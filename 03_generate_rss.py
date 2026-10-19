@@ -131,6 +131,9 @@ def create_episode_item(episode):
     # Get file size
     file_size = local_file.stat().st_size if local_file.exists() else 0
 
+    # MIME type from the audio URL extension
+    audio_type = "audio/mp4" if audio_url.lower().endswith(".m4a") else "audio/mpeg"
+
     # Create subtitle (first 125 chars of description without HTML)
     import re
     subtitle_text = re.sub('<[^<]+?>', '', description)
