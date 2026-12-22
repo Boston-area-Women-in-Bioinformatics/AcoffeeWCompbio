@@ -15,8 +15,8 @@
         <description>Step into the world where algorithms meet biology! Hosts Lorena Pantano and Alex Bartlett, two dynamic women in science, unravel the complexities and curiosities of computational biology. Each episode, they break down complicated analyses, demystify big data approaches, and share real-world stories from their own bioinformatics research adventures. Whether you’re a seasoned bioinformatician or just bio-curious, Alex and Lorena's engaging banter, expert interviews, and practical tips will guide you through the fascinating process of turning raw biological data into meaningful scientific discoveries. Join them as they make computation in the life sciences accessible—and even a little bit fun!</description>
         <language>en</language>
         <copyright>Lorena Pantano</copyright>
-        <lastBuildDate>Wed, 25 Nov 2026 03:26:21 +0000</lastBuildDate>
-        <pubDate>Wed, 25 Nov 2026 03:26:21 +0000</pubDate>
+        <lastBuildDate>Mon, 21 Dec 2026 20:20:33 +0000</lastBuildDate>
+        <pubDate>Mon, 21 Dec 2026 20:20:33 +0000</pubDate>
         <generator>Self-hosted podcast feed</generator>
         <spotify:countryOfOrigin>us</spotify:countryOfOrigin>
 
@@ -53,6 +53,32 @@
         <itunes:image href="https://podcast.boston-wib.org/podcast-artwork-2026.jpg"/>
         <googleplay:image href="https://podcast.boston-wib.org/podcast-artwork-2026.jpg"/>
 
+        <item>
+            <title>12 Resolutions, One Year Later: A CompBio Report Card</title>
+            <guid isPermaLink="false">b6f7583c39a8dfcb0c2ce799b769fd3ad27ae023</guid>
+            <description><![CDATA[<p>A year ago, Saba Nafees and Sharvari Narendra sat down and laid out 12 New Year's resolutions for computational biologists — everything from using AI tools responsibly to finally commenting their code. For the last episode of the year, Sharvari returns to the host chair she stepped away from mid-year, and the two of them go resolution by resolution for an honest report card: what stuck, what fell apart by February, and what they'd tell January-them now. No outside guest this time — just the two of them, a cup of coffee, and a look back at the whole year of the show.</p><p><br /></p><p><b>Links:</b></p><ul><li><a href="https://podcast.boston-wib.org">Season 1 Archive</a></li></ul><p><br /></p><p>Thanks to <b>Amulya Shastry</b> and <b>Yaseswini Neelamraju</b> for editing and management support, <b>Dina Issakova</b> for the cover art and <b>Valisha Shah</b> and <b>Elyse Loveman</b> for social media support.</p><p><br /></p><p>Follow us on LinkedIn: https://www.linkedin.com/in/saba-nafees/ and https://www.linkedin.com/in/sharvarinarendra/</p>]]></description>
+            <content:encoded><![CDATA[<p>A year ago, Saba Nafees and Sharvari Narendra sat down and laid out 12 New Year's resolutions for computational biologists — everything from using AI tools responsibly to finally commenting their code. For the last episode of the year, Sharvari returns to the host chair she stepped away from mid-year, and the two of them go resolution by resolution for an honest report card: what stuck, what fell apart by February, and what they'd tell January-them now. No outside guest this time — just the two of them, a cup of coffee, and a look back at the whole year of the show.</p><p><br /></p><p><b>Links:</b></p><ul><li><a href="https://podcast.boston-wib.org">Season 1 Archive</a></li></ul><p><br /></p><p>Thanks to <b>Amulya Shastry</b> and <b>Yaseswini Neelamraju</b> for editing and management support, <b>Dina Issakova</b> for the cover art and <b>Valisha Shah</b> and <b>Elyse Loveman</b> for social media support.</p><p><br /></p><p>Follow us on LinkedIn: https://www.linkedin.com/in/saba-nafees/ and https://www.linkedin.com/in/sharvarinarendra/</p>]]></content:encoded>
+            <pubDate>Dec, 21 Oct 2026 16:12:00 +0000</pubDate>
+            <enclosure url="https://archive.org/download/valisha-acoffeewithcompbio-test/season2_ep12.mp3" length="31801677" type="audio/mpeg"/>
+            <link>https://podcast.boston-wib.org</link>
+
+            <itunes:author>Lorena Pantano</itunes:author>
+            <itunes:explicit>false</itunes:explicit>
+            <itunes:keywords>life science,data science,bioinformatics,computational biology</itunes:keywords>
+            <itunes:duration>33:07</itunes:duration>
+            <itunes:episodeType>full</itunes:episodeType>
+            <itunes:season>2</itunes:season>
+            <podcast:season>2</podcast:season>
+            <itunes:episode>12</itunes:episode>
+            <podcast:episode>12</podcast:episode>
+            <itunes:subtitle>A year ago, Saba Nafees and Sharvari Narendra sat down and laid out 12 New Year's resolutions for computational biologists — ...</itunes:subtitle>
+
+            <googleplay:author>Lorena Pantano</googleplay:author>
+            <googleplay:explicit>false</googleplay:explicit>
+
+            <itunes:image href="https://podcast.boston-wib.org/podcast-artwork-2026.jpg"/>
+            <googleplay:image href="https://podcast.boston-wib.org/podcast-artwork-2026.jpg"/>
+        </item>
         <item>
             <title>Are research institutes the best of both worlds?</title>
             <guid isPermaLink="false">83bb42c89461b095c842bb140b4f80d5b1fe9497</guid>

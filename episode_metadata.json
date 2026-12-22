@@ -3,7 +3,18 @@
   "podcast_description": "Step into the world where algorithms meet biology! Hosts Lorena Pantano and Alex Bartlett, two dynamic women in science, unravel the complexities and curiosities of computational biology. Each episode, they break down complicated analyses, demystify big data approaches, and share real-world stories from their own bioinformatics research adventures. Whether you’re a seasoned bioinformatician or just bio-curious, Alex and Lorena's engaging banter, expert interviews, and practical tips will guide you through the fascinating process of turning raw biological data into meaningful scientific discoveries. Join them as they make computation in the life sciences accessible—and even a little bit fun!\n\nHosted on Ausha. See ausha.co/privacy-policy for more information.",
   "episodes": [
     {
-            "season": 2,
+      "season": 2,
+      "number": 12,
+      "title": "12 Resolutions, One Year Later: A CompBio Report Card",
+      "description": "<p>A year ago, Saba Nafees and Sharvari Narendra sat down and laid out 12 New Year's resolutions for computational biologists — everything from using AI tools responsibly to finally commenting their code. For the last episode of the year, Sharvari returns to the host chair she stepped away from mid-year, and the two of them go resolution by resolution for an honest report card: what stuck, what fell apart by February, and what they'd tell January-them now. No outside guest this time — just the two of them, a cup of coffee, and a look back at the whole year of the show.</p><p><br /></p><p><b>Links:</b></p><ul><li><a href=\"https://podcast.boston-wib.org\">Season 1 Archive</a></li></ul><p><br /></p><p>Thanks to <b>Amulya Shastry</b> and <b>Yaseswini Neelamraju</b> for editing and management support, <b>Dina Issakova</b> for the cover art and <b>Valisha Shah</b> and <b>Elyse Loveman</b> for social media support.</p><p><br /></p><p>Follow us on LinkedIn: https://www.linkedin.com/in/saba-nafees/ and https://www.linkedin.com/in/sharvarinarendra/</p>",
+      "published": "Dec, 21 Oct 2026 16:12:00 +0000",
+      "duration": "33:07",
+      "original_audio_url": "",
+      "local_file": "audio/season2_ep12.mp3",
+      "archive_url": "https://archive.org/download/valisha-acoffeewithcompbio-test/season2_ep12.mp3"
+    },
+    {
+      "season": 2,
       "number": 11,
       "title": "Are research institutes the best of both worlds?",
       "description": "<p>How do non-profit research institutes differ from traditional academic labs and industry? How does your day-to-day look like when you are in a junior role vs when you are running a team? In this episode of A coffee with compbio, our host Amulya Shastry leads a panel of 3 scientists from Broad, Allen and Salk. They compare job duties, funding, day-to-day tasks, salaries, benefits and freedom of research in their roles and advice on how to try and land a role at these institutes. Are you looking to make your next move and want to learn more? Listen to our episode now!</p><p><br /></p><p><b>Links:</b></p><ul><li><a href=\"https://podcast.boston-wib.org\">Season 1 Archive</a></li></ul><p><br /></p><p>Thanks to <b>Amulya Shastry</b> and <b>Yaseswini Neelamraju</b> for editing and management support, <b>Dina Issakova</b> for the cover art and <b>Valisha Shah</b> and <b>Elyse Loveman</b> for social media support.</p><p><br /></p><p>Follow us on LinkedIn: https://www.linkedin.com/in/saba-nafees/ and https://www.linkedin.com/in/sharvarinarendra/</p>",
@@ -11,7 +22,7 @@
       "duration": "1:11:05",
       "original_audio_url": "",
       "local_file": "audio/season2_ep11.mp3",
-      "archive_url": "https://archive.org/download/valisha-acoffeewithcompbio-test/season2_ep11.mp3"   
+      "archive_url": "https://archive.org/download/valisha-acoffeewithcompbio-test/season2_ep11.mp3"
     },
     {
       "season": 2,
@@ -22,7 +33,8 @@
       "duration": "56:00",
       "original_audio_url": "",
       "local_file": "audio/Season_2_Episode_10.mp3",
-      "archive_url": "https://archive.org/download/acoffeewithcompbio-s02e10/Season_2_Episode_10.mp3"},
+      "archive_url": "https://archive.org/download/acoffeewithcompbio-s02e10/Season_2_Episode_10.mp3"
+    },
     {
       "season": 2,
       "number": 9,
